@@ -1,0 +1,134 @@
+[
+  {
+    "patient_id": "0040",
+    "name": "Pranathi",
+    "age": 19,
+    "contact": "289462894",
+    "appointments": [
+      {
+        "appointment_id": "A001",
+        "doctor_id": "D001",
+        "date": "2025-11-17T09:00:00"
+      },
+      {
+        "appointment_id": "A002",
+        "doctor_id": "D004",
+        "date": "2025-11-25T12:00:00"
+      }
+    ]
+  },
+  {
+    "patient_id": "0029",
+    "name": "Likitha",
+    "age": 20,
+    "contact": "295785893805",
+    "appointments": [
+      {
+        "appointment_id": "A001",
+        "doctor_id": "D001",
+        "date": "2025-11-28T14:00:00"
+      }
+    ]
+  },
+  {
+    "patient_id": "0036",
+    "name": "Nidhi",
+    "age": 20,
+    "contact": "298364835",
+    "appointments": []
+  },
+  {
+    "patient_id": "0024",
+    "name": "Usha",
+    "age": 43,
+    "contact": "986598498",
+    "appointments": []
+  },
+  {
+    "patient_id": "0026",
+    "name": "Nanditha",
+    "age": 15,
+    "contact": "843655823764",
+    "appointments": []
+  },
+  {
+    "patient_id": "0018",
+    "name": "Soma",
+    "age": 53,
+    "contact": "928498494",
+    "appointments": [
+      {
+        "appointment_id": "A001",
+        "doctor_id": "D003",
+        "date": "2025-11-25T11:00:00"
+      }
+    ]
+  },
+  {
+    "patient_id": "0020",
+    "name": "Sara",
+    "age": 23,
+    "contact": "9856828034",
+    "appointments": []
+  },
+  {
+    "patient_id": "0045",
+    "name": "Niranjan ",
+    "age": 45,
+    "contact": "9865949e",
+    "appointments": [
+      {
+        "appointment_id": "A001",
+        "doctor_id": "D007",
+        "date": "2025-11-27T15:00:00"
+      }
+    ]
+  },
+  {
+    "patient_id": "0021",
+    "name": "Kanaka",
+    "age": 69,
+    "contact": "84361578949",
+    "appointments": [
+      {
+        "appointment_id": "A001",
+        "doctor_id": "D005",
+        "date": "2025-11-29T14:00:00"
+      }
+    ]
+  },
+  {
+    "patient_id": "0021",
+    "name": "Kanaka",
+    "age": 68,
+    "contact": "84361578949",
+    "appointments": []
+  },
+  {
+    "patient_id": "0021",
+    "name": "Kanaka",
+    "age": 68,
+    "contact": "84361578949",
+    "appointments": []
+  },
+  {
+    "patient_id": "a1",
+    "name": "gahu",
+    "age": 23,
+    "contact": "23276877768798876567890987676567899",
+    "appointments": [
+      {
+        "appointment_id": "A001",
+        "doctor_id": "D007",
+        "date": "2025-11-28T09:00:00"
+      }
+    ]
+  },
+  {
+    "patient_id": "0020",
+    "name": "Sara",
+    "age": 32,
+    "contact": "9856828034",
+    "appointments": []
+  }
+]
